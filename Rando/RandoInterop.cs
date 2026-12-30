@@ -92,6 +92,7 @@ namespace GeoRando {
             InteropTag tag = obj.GetOrAddTag<InteropTag>();
             tag.Message = "RandoSupplementalMetadata";
             tag.Properties["ModSource"] = GeoRando.instance.GetName();
+            tag.Properties["PoolGroup"] = "Geo Rocks";
             return tag;
         }
     }
